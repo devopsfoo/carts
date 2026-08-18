@@ -1,5 +1,4 @@
 pipeline{
-
     agent any
 
       tools{
@@ -22,7 +21,7 @@ pipeline{
                
             }
         }
-        stage('three'){
+        stage('package'){
             steps{
                 echo 'this is the package job'
                 sh 'mvn package -DskipTests'
